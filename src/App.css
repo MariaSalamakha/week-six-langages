@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  justify-content: center;
+  background-color: #D1E8E4;
+}
+
+.person {
+  margin: 10px;
+}
+
+h2{
+  margin-top: 30px;
+}
+
+.btn {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+button {
+  background-color: #C37B89;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  text-transform: uppercase;
+}
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #D1E8E4;
+}
